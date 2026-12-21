@@ -7,11 +7,11 @@
     {
       "name": "dragoman",
       "description": "Makes OpenAI Codex a native-feeling subagent inside Claude Code — approvals, progress, and permissions mapped onto Claude's own mechanisms.",
-      "version": "1.196.120",
+      "version": "1.198.121",
       "source": {
         "source": "archive",
-        "url": "https://github.com/danielbodart/dragoman/releases/download/v1.196.120/dragoman-plugin.zip",
-        "sha256": "59f01e0a654fd4f3cfbf93aaa7574748bb44310f34e13aa118578431efeb062a"
+        "url": "https://github.com/danielbodart/dragoman/releases/download/v1.198.121/dragoman-plugin.zip",
+        "sha256": "51aaf2f56efd5f6c52f2d94d52406a7da97557ad2bee4b966da2afe42c2ee441"
       }
     }
   ]
